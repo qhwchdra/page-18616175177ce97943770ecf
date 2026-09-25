@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.545g3o.cn/sitemap.xml
